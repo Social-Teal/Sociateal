@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Livestream Creator Resources | Twitch, Kick & Rumble Guides</title>
+
+  <meta name="description" content="Explore practical livestreaming resources, channel optimization tips, audience engagement strategies, and creator guides for Twitch, Kick, and Rumble.">
+
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Livestream Creator Resources">
+  <meta property="og:description" content="Practical streaming guides and resources for Twitch, Kick, and Rumble creators.">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --dark: #163D35;
+      --teal: #16866A;
+      --mint: #EAF4F1;
+      --slate: #52616B;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--slate);
+      line-height: 1.7;
+      background: var(--white);
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #e5eeeb;
+      padding: 18px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--dark);
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--teal);
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--dark);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero {
+      background: var(--mint);
+      padding: 85px 20px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 13px;
+    }
+
+    h1 {
+      color: var(--dark);
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.15;
+      max-width: 850px;
+      margin: 15px auto;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 15px auto 25px;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--teal);
+      color: var(--white);
+      padding: 12px 23px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin: 5px;
+    }
+
+    .button:hover {
+      background: var(--dark);
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    h2 {
+      color: var(--dark);
+      font-size: 32px;
+      line-height: 1.25;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      color: var(--dark);
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .section-intro {
+      max-width: 760px;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--mint);
+      border: 1px solid #dcebe5;
+      border-radius: 12px;
+      padding: 26px;
+    }
+
+    .card p {
+      margin-bottom: 15px;
+    }
+
+    .platform {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .resource-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .resource {
+      padding: 22px;
+      border-left: 4px solid var(--teal);
+      background: #f7faf9;
+    }
+
+    .resource p {
+      margin-top: 7px;
+    }
+
+    .checklist {
+      background: var(--mint);
+      padding: 35px;
+      border-radius: 12px;
+    }
+
+    .checklist ul {
+      padding-left: 22px;
+      margin-top: 15px;
+    }
+
+    .checklist li {
+      margin-bottom: 9px;
+    }
+
+    .cta {
+      background: var(--dark);
+      color: var(--white);
+      text-align: center;
+      padding: 55px 25px;
+      border-radius: 12px;
+    }
+
+    .cta h2 {
+      color: var(--white);
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: 10px auto 20px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #dce9e4;
+      padding: 35px 0;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: var(--white);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-content p {
+      max-width: 550px;
+    }
+
+    .small {
+      font-size: 13px;
+      margin-top: 22px;
+      opacity: .8;
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      .grid,
+      .resource-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 60px 15px;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">Social<span>Teal</span> Resources</a>
+
+    <nav aria-label="Main navigation">
+      <a href="#platforms">Platforms</a>
+      <a href="#resources">Resources</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="eyebrow">Livestream Creator Resource Library</div>
+
+      <h1>Practical Resources to Help You Grow as a Streamer</h1>
+
+      <p>
+        Explore useful streaming guides, channel optimization tips,
+        audience engagement strategies, and practical resources for
+        creators building communities on Twitch, Kick, and Rumble.
+      </p>
+
+      <a class="button" href="#platforms">Explore Platform Guides</a>
+      <a class="button" href="#resources">Browse Resources</a>
+    </div>
+  </section>
+
+  <section id="platforms">
+    <div class="container">
+      <h2>Explore Streaming Platforms</h2>
+
+      <p class="section-intro">
+        Every livestreaming platform has its own audience, features,
+        and discovery opportunities. Start with the guides that match
+        the platform you use.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <span class="platform">Platform Guide</span>
+          <h3>Twitch Streaming Resources</h3>
+
+          <p>
+            Learn how to improve your Twitch channel, plan engaging
+            livestreams, build a recognizable identity, and encourage
+            meaningful viewer participation.
+          </p>
+
+          <a href="#resources">Explore Twitch resources →</a>
+          <br>
+          <a href="https://socialteal.com/buy-twitch-viewers/">
+            Explore Twitch viewer services →
+          </a>
+        </article>
+
+        <article class="card">
+          <span class="platform">Platform Guide</span>
+          <h3>Kick Streaming Resources</h3>
+
+          <p>
+            Discover practical Kick streaming tips covering channel
+            setup, content planning, live chat interaction, and
+            community development.
+          </p>
+
+          <a href="#resources">Explore Kick resources →</a>
+          <br>
+          <a href="https://socialteal.com/buy-kick-followers/">
+            Explore Kick follower services →
+          </a>
+        </article>
+
+        <article class="card">
+          <span class="platform">Platform Guide</span>
+          <h3>Rumble Creator Resources</h3>
+
+          <p>
+            Understand Rumble publishing, improve video presentation,
+            organize your content, and develop a consistent channel
+            strategy.
+          </p>
+
+          <a href="#resources">Explore Rumble resources →</a>
+          <br>
+          <a href="https://socialteal.com/buy-rumble-views/">
+            Explore Rumble video services →
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="container">
+      <h2>Essential Resources for Streamers</h2>
+
+      <p class="section-intro">
+        Building a sustainable channel involves more than going live.
+        These practical topics can help creators make better decisions
+        at every stage of their streaming journey.
+      </p>
+
+      <div class="resource-list">
+
+        <article class="resource">
+          <h3>1. Channel Optimization</h3>
+          <p>
+            Improve your channel description, profile image, banners,
+            stream categories, and presentation so visitors understand
+            what your content offers.
+          </p>
+        </article>
+
+        <article class="resource">
+          <h3>2. Content Planning</h3>
+          <p>
+            Develop a repeatable streaming schedule, choose content
+            themes, and plan sessions that give viewers a reason
+            to return.
+          </p>
+        </article>
+
+        <article class="resource">
+          <h3>3. Audience Engagement</h3>
+          <p>
+            Use thoughtful conversation prompts, respond to chat,
+            welcome newcomers, and create opportunities for viewers
+            to participate.
+          </p>
+        </article>
+
+        <article class="resource">
+          <h3>4. Streaming Quality</h3>
+          <p>
+            Review your microphone, lighting, internet connection,
+            video settings, and streaming software before going live.
+          </p>
+        </article>
+
+        <article class="resource">
+          <h3>5. Video Discovery</h3>
+          <p>
+            Write descriptive titles, create clear thumbnails,
+            organize video content, and share useful clips
+            across relevant channels.
+          </p>
+        </article>
+
+        <article class="resource">
+          <h3>6. Performance Analysis</h3>
+          <p>
+            Review available analytics to understand viewing patterns,
+            audience retention, engagement, and which content
+            deserves further development.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="container">
+      <div class="checklist">
+        <h2>Pre-Stream Checklist</h2>
+
+        <p>
+          A simple routine can help prevent avoidable problems
+          during a livestream. Review these essentials before
+          starting your next session.
+        </p>
+
+        <ul>
+          <li>Check your microphone and audio levels.</li>
+          <li>Test your camera, lighting, and video quality.</li>
+          <li>Confirm your internet connection is stable.</li>
+          <li>Review your stream title and category.</li>
+          <li>Check your streaming software and scenes.</li>
+          <li>Prepare topics or activities for the session.</li>
+          <li>Make sure your chat moderation settings are ready.</li>
+          <li>Review your stream for privacy and safety concerns.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>About This Resource Library</h2>
+
+      <p class="section-intro">
+        This independent resource library shares educational
+        information for livestreamers and digital creators.
+        Its goal is to make platform features, channel development,
+        content planning, and audience engagement easier to understand.
+      </p>
+
+      <p>
+        The guides cover practical topics relevant to Twitch,
+        Kick, and Rumble. Creators should always review each
+        platform's official rules and policies before using
+        third-party tools or services.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>Explore More Creator Growth Resources</h2>
+
+        <p>
+          Visit SocialTeal to learn about its social media growth
+          services for livestreamers and digital creators.
+          Review available services and platform requirements
+          before making a decision.
+        </p>
+
+        <a class="button" href="https://socialteal.com/">
+          Visit SocialTeal
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div>
+        <div class="logo" style="color:#FFFFFF;">
+          Social<span>Teal</span> Resources
+        </div>
+
+        <p>
+          Practical educational resources for Twitch, Kick,
+          and Rumble creators.
+        </p>
+      </div>
+
+      <div>
+        <strong>Explore</strong><br>
+        <a href="#platforms">Platform Guides</a><br>
+        <a href="#resources">Creator Resources</a><br>
+        <a href="#checklist">Pre-Stream Checklist</a>
+      </div>
+    </div>
+
+    <p class="small">
+      © 2026 SocialTeal Resources. Independent educational resource.
+      Not affiliated with Twitch, Kick, or Rumble.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
